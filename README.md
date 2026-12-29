@@ -27,6 +27,7 @@ addon | version | maintainers | summary
 [salesperson_transfer_portfolio](salesperson_transfer_portfolio/) | 18.0.1.0.0 |  | Transfer Client Portfolio Between Salespersons.
 [salesperson_transfer_portfolio_commission](salesperson_transfer_portfolio_commission/) | 18.0.1.0.0 |  | Salesperson Transfer Portfolio Commission
 [sy_crm_commercial_autoassign](sy_crm_commercial_autoassign/) | 18.0.1.0.0 |  | Automatically assign salespersons to partners based on ZIP codes
+[sy_crm_phonecall_salesperson](sy_crm_phonecall_salesperson/) | 18.0.1.0.0 |  | Assign a salesperson to CRM phone calls
 [sy_crm_salesperson_planner_extended](sy_crm_salesperson_planner_extended/) | 18.0.1.0.0 |  | Extend salesperson planner rescheduling functionality
 [sy_crm_salesperson_planner_extended_phonecall](sy_crm_salesperson_planner_extended_phonecall/) | 18.0.1.0.1 |  | CRM Salesperson Planner Extended Phonecall
 [sy_crm_salesperson_planner_extended_phonecall_summary_predefined](sy_crm_salesperson_planner_extended_phonecall_summary_predefined/) | 18.0.1.0.0 |  | Use predefined summaries when rescheduling visits as phone calls
